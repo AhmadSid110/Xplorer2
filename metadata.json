@@ -1,0 +1,5 @@
+{
+  "name": "DroidExplorer Web Sim",
+  "description": "A high-fidelity simulation of a modern Android File Explorer featuring dual-pane navigation, storage cleaning, and simulated file operations.",
+  "requestFramePermissions": []
+}
